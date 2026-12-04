@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Manrope', Arial, sans-serif;
+  background-color: theme('colors.bg');
+  color: theme('colors.body');
+}
